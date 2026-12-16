@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Loader bundles",
+    "slug": "loader-bundles",
+    "web": { "output": "server" },
+    "plugins": ["expo-router"],
+    "experiments": { "reactCompiler": true }
+  }
+}
